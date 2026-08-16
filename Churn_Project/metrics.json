@@ -1,0 +1,97 @@
+{
+  "dataset_shape": [
+    7043,
+    20
+  ],
+  "missing_before": 11,
+  "missing_after": 0,
+  "train_size": 5634,
+  "test_size": 1409,
+  "churn_rate_pct": 26.54,
+  "stats": {
+    "t_stat": 18.4075,
+    "p_value": 0.0,
+    "bs_ci_low": 73.29,
+    "bs_ci_high": 75.57,
+    "churned_mean_monthly": 74.44,
+    "not_churned_mean_monthly": 61.27
+  },
+  "logistic_regression": {
+    "accuracy": 0.7424,
+    "precision": 0.5095,
+    "recall": 0.7861,
+    "f1": 0.6183,
+    "confusion_matrix": [
+      [
+        752,
+        283
+      ],
+      [
+        80,
+        294
+      ]
+    ],
+    "best_cv_f1": 0.6296,
+    "best_params": "{'classifier__C': 0.1, 'classifier__penalty': 'l2', 'classifier__solver': 'lbfgs'}"
+  },
+  "knn": {
+    "accuracy": 0.7722,
+    "precision": 0.5734,
+    "recall": 0.5535,
+    "f1": 0.5633,
+    "confusion_matrix": [
+      [
+        881,
+        154
+      ],
+      [
+        167,
+        207
+      ]
+    ],
+    "best_cv_f1": 0.5855,
+    "best_params": "{'classifier__metric': 'manhattan', 'classifier__n_neighbors': 15, 'classifier__weights': 'uniform'}"
+  },
+  "best_model": "Logistic Regression",
+  "best_metrics": {
+    "accuracy": 0.7424,
+    "precision": 0.5095,
+    "recall": 0.7861,
+    "f1": 0.6183,
+    "confusion_matrix": [
+      [
+        752,
+        283
+      ],
+      [
+        80,
+        294
+      ]
+    ],
+    "best_cv_f1": 0.6296,
+    "best_params": "{'classifier__C': 0.1, 'classifier__penalty': 'l2', 'classifier__solver': 'lbfgs'}"
+  },
+  "numeric_features": [
+    "SeniorCitizen",
+    "Tenure",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "cat_features": [
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ]
+}
